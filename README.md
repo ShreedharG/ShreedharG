@@ -11,9 +11,8 @@
 
 ## ✨ About Me
 
-- 🎓 B.Tech Grad from **LNMIIT, Jaipur, India** passionate about modern development and real-world problem solving
-- 👨🏻‍🏫 Solved 400+ DSA problems, building consistency and complex logic
-- 💡 Enjoy exploring systems, building projects, and learning how tech shapes experiences and solves real-world challenges
+- 🎓 B.Tech Grad from **New Delhi, India** passionate about modern development and real-world problem solving
+- 👨🏻‍🏫 Solved 350+ DSA problems, building consistency and complex logic
 - ⚙️ Currently working in skills involving Full-Stack Development, System Design, and AI-powered applications
 - 🎯 Goal: Build technology that genuinely helps people — while growing every day as a learner, engineer, and contributor to the tech community
 
